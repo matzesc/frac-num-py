@@ -1,12 +1,12 @@
 [project]
 name = "fracnum"
-version = "0.1.0"
+version = "1.0.0"
 description = "Fractional number library with prime factorization for PLL and filter design"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 authors = [
-    { name = "Mathias" }
+    { name = "Mathias Schmalisch" }
 ]
 
 [project.optional-dependencies]
